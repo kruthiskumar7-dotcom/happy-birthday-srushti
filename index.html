@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Srushti 🌸</title>
+
+<!-- Google Fonts: Poppins for body, Pacifico for headings -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================================= -->
+<!-- AMBIENT BACKGROUND LAYERS (visible everywhere) -->
+<!-- ============================================= -->
+<div class="ambient-layer" aria-hidden="true">
+  <div id="petals-container"></div>
+  <div id="hearts-container"></div>
+  <div id="sparkles-container"></div>
+  <div class="cloud cloud-1">☁️</div>
+  <div class="cloud cloud-2">☁️</div>
+  <div class="cloud cloud-3">☁️</div>
+</div>
+
+<!-- ============================================= -->
+<!-- MUSIC PLAYER (hidden audio + mute toggle)      -->
+<!-- ============================================= -->
+<audio id="bgMusic" loop preload="auto">
+  <source src="assets/music/birthday.mp3" type="audio/mpeg">
+</audio>
+<button id="muteBtn" class="mute-btn" aria-label="Mute or unmute music">🔊</button>
+
+<!-- ============================================= -->
+<!-- LANDING PAGE                                   -->
+<!-- ============================================= -->
+<section id="landing" class="landing">
+  <div class="landing-inner">
+    <div class="gift-emoji" id="giftEmoji">🎁</div>
+    <h1 class="landing-title">
+      Happy Birthday<br>
+      <span class="script-name">Srushti 🌸</span>
+    </h1>
+    <p class="landing-subtitle">A little corner of the internet made only for you ❤️</p>
+    <button id="openSurpriseBtn" class="btn-primary">Open Your Surprise ❤️</button>
+  </div>
+</section>
+
+<!-- ============================================= -->
+<!-- SCRAPBOOK (hidden until surprise opened)       -->
+<!-- ============================================= -->
+<main id="scrapbook" class="scrapbook">
+
+  <!-- progress dots -->
+  <nav class="progress-nav" id="progressNav" aria-label="Scrapbook section progress"></nav>
+
+  <!-- ===================== SECTION 1 — WELCOME ===================== -->
+  <section class="page section-welcome" data-section="0">
+    <div class="page-inner">
+      <h2 class="page-title typing-heading" data-text="Happy Birthday Bestie 🌸">Happy Birthday Bestie 🌸</h2>
+      <p class="page-text fade-in-text">
+        Every page has a memory.<br>
+        Every memory has a smile.
+      </p>
+      <div class="scroll-hint">scroll to begin our story ↓</div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 2 — OUR JOURNEY ===================== -->
+  <section class="page section-journey" data-section="1">
+    <div class="page-inner">
+      <p class="eyebrow">Chapter One</p>
+      <h2 class="page-title">Our Journey ❤️</h2>
+      <div class="timeline">
+        <p class="timeline-text">It all started because of our PU College.</p>
+        <p class="timeline-text">Who knew one bus ride would give me such an amazing best friend?</p>
+      </div>
+      <div class="polaroid-gallery" id="galleryJourney" data-category="journey"></div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 3 — BUS MEMORIES ===================== -->
+  <section class="page section-bus" data-section="2">
+    <div class="page-inner">
+      <p class="eyebrow">Chapter Two</p>
+      <h2 class="page-title">Bus Memories 🚌</h2>
+      <p class="page-text">Those everyday bus rides slowly became some of the happiest memories of my life.</p>
+      <div class="polaroid-gallery" id="galleryBus" data-category="bus"></div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 4 — COLLEGE MEMORIES ===================== -->
+  <section class="page section-college" data-section="3">
+    <div class="page-inner">
+      <p class="eyebrow">Chapter Three</p>
+      <h2 class="page-title">College Memories 🎓</h2>
+      <div class="pinterest-gallery" id="galleryCollege" data-category="college"></div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 5 — FUNNY MEMORIES ===================== -->
+  <section class="page section-funny" data-section="4">
+    <div class="page-inner">
+      <p class="eyebrow">Chapter Four</p>
+      <h2 class="page-title">Funny Memories 😂</h2>
+      <div class="funny-gallery" id="galleryFunny" data-category="funny"></div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 6 — FRIENDS ===================== -->
+  <section class="page section-friends" data-section="5">
+    <div class="page-inner">
+      <p class="eyebrow">Chapter Five</p>
+      <h2 class="page-title">Friends ❤️</h2>
+      <p class="page-text">Some friendships quietly become family.</p>
+      <div class="polaroid-gallery" id="galleryFriends" data-category="friends"></div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 7 — LETTER ===================== -->
+  <section class="page section-letter" data-section="6">
+    <div class="page-inner">
+      <p class="eyebrow">Chapter Six</p>
+      <h2 class="page-title">A Letter For You 💌</h2>
+      <div class="letter-card">
+        <div class="letter-paper">
+          <p>Firstly happy birthday bestie.</p>
+          <p>I still remember we met in the bus because of our honorable PU college.</p>
+          <p>Then we became best friend.</p>
+          <p>You are my evergreen memory in college.</p>
+          <p>You, Purvika, Rishika and Shreyas always made me happy.</p>
+          <p>You guys are my all time favourites.</p>
+          <p>During your birthday we have holidays and you know my parents won't send me out.</p>
+          <p>Hence I made this website just for you.</p>
+          <p>You were always there in every situation of my life.</p>
+          <p>After Meghana you are the only person with whom I truly felt comfortable.</p>
+          <p>You guys always listened to me.</p>
+          <p>Whenever I cried you consoled me.</p>
+          <p>You shared the burden in my heart.</p>
+          <p>I agree I talk a lot.</p>
+          <p>But you always listened patiently.</p>
+          <p>You always reply to whatever I send.</p>
+          <p>Sometimes late.</p>
+          <p>But you always reply.</p>
+          <p>Thank you for every bus ride.</p>
+          <p>Every selfie.</p>
+          <p>Every laugh.</p>
+          <p>Every memory.</p>
+          <p>You all have the best place in my heart.</p>
+          <p class="letter-name">Srushti&hellip;</p>
+          <p>I am really happy to say that</p>
+          <p class="letter-emphasis">You are my best friend.</p>
+          <p class="letter-emphasis">I love you always ❤️</p>
+          <p>Happy Birthday once again.</p>
+        </div>
+        <div class="wax-seal">💌</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FINAL PAGE ===================== -->
+  <section class="page section-final" data-section="7">
+    <canvas id="confettiCanvas"></canvas>
+    <div class="page-inner">
+      <div class="pinterest-gallery final-collage" id="galleryFinal" data-category="final"></div>
+      <h2 class="page-title final-title">Happy Birthday Srushti ❤️</h2>
+      <p class="page-text final-text">
+        Stay exactly the way you are.<br>
+        Cute. Kind. Joyful. Silly.<br>
+        Never change.
+      </p>
+      <p class="thank-you-text">Thank You For Being My Best Friend ❤️</p>
+      <button id="replayBtn" class="btn-secondary">Read It Again ↻</button>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================= -->
+<!-- LIGHTBOX FOR ENLARGED PHOTOS                   -->
+<!-- ============================================= -->
+<div id="lightbox" class="lightbox">
+  <button id="lightboxClose" class="lightbox-close" aria-label="Close photo">✕</button>
+  <img id="lightboxImg" src="" alt="Enlarged memory">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
